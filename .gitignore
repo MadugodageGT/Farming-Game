@@ -1,0 +1,21 @@
+# Build output
+build/
+out/
+cmake-build-*/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+CMakeUserPresets.json
+
+# Other editors
+.idea/
+.vscode/
+
+# ImGui layout file (the game does not write it, but the sandbox did)
+imgui.ini
+
+# OS files
+.DS_Store
+Thumbs.db
